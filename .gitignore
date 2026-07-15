@@ -1,10 +1,31 @@
+# Python virtual environment
 .venv/
-__pycache__/
-.ipynb_checkpoints/
-*.pyc
-.DS_Store
+venv/
 
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated data and models
+data/processed/
 models/*.pkl
 models/*.joblib
 
-data/processed/
+# Raw dataset
+data/raw/*.csv
