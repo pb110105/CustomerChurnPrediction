@@ -76,19 +76,27 @@ data/raw/
 
 ## 4. Current Progress
 
+## 4. Current Progress
+
 - [x] Define the business problem
 - [x] Create the project structure
 - [x] Set up the Python environment
 - [x] Load and inspect the dataset
 - [x] Inspect column names and data types
 - [x] Check missing and blank values
-- [x] Check duplicated rows
-- [x] Check duplicated customer IDs
+- [x] Check duplicated rows and customer IDs
 - [x] Analyze the target distribution
 - [x] Identify potential target leakage
-- [ ] Clean and transform the data
+- [x] Standardize column names
+- [x] Convert `Total Charges` to a numeric variable
+- [x] Handle missing values in `Total Charges`
+- [x] Identify constant and unnecessary columns
+- [x] Separate model features from leakage variables
+- [x] Create the cleaned full dataset
+- [x] Create the model-ready dataset
 - [ ] Perform exploratory data analysis
 - [ ] Build the preprocessing pipeline
+- [ ] Split the training and testing data
 - [ ] Train a baseline model
 - [ ] Compare multiple machine learning models
 - [ ] Tune model hyperparameters
@@ -97,8 +105,6 @@ data/raw/
 - [ ] Select a churn classification threshold
 - [ ] Develop a Streamlit application
 - [ ] Provide customer retention recommendations
-
----
 
 ## 5. Initial Data Understanding
 
