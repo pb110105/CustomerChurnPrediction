@@ -1,0 +1,13 @@
+model,metric,mean,std
+Dummy Classifier,accuracy,0.7346467539058252,9.424729039042568e-05
+Dummy Classifier,precision,0.0,0.0
+Dummy Classifier,recall,0.0,0.0
+Dummy Classifier,f1,0.0,0.0
+Dummy Classifier,roc_auc,0.5,0.0
+Dummy Classifier,pr_auc,0.2653532460941748,9.424729039040346e-05
+Logistic Regression,accuracy,0.8118582949435856,0.011651168422811038
+Logistic Regression,precision,0.6667113869090835,0.023681514133990646
+Logistic Regression,recall,0.5819397993311037,0.04214577659404246
+Logistic Regression,f1,0.6208297872437804,0.029415212220224543
+Logistic Regression,roc_auc,0.8589556544624513,0.012620588018310959
+Logistic Regression,pr_auc,0.6799839305474911,0.02043220507594794
