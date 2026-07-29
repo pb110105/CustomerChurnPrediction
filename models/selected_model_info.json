@@ -1,0 +1,13 @@
+{
+    "model_name": "Tuned XGBoost",
+    "model_path": "..\\models\\tuned_xgboost.joblib",
+    "threshold": 0.35000000000000003,
+    "selection_rule": "Maximize F2 among configurations with precision >= 0.50 and recall >= 0.75",
+    "minimum_precision": 0.5,
+    "minimum_recall": 0.75,
+    "oof_precision": 0.5025106218617227,
+    "oof_recall": 0.8702341137123746,
+    "oof_f1": 0.6371204701273262,
+    "oof_f2": 0.7591317539969658,
+    "oof_alert_rate": 0.459531416400426
+}
