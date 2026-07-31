@@ -1,0 +1,15 @@
+{
+    "model_name": "Tuned XGBoost",
+    "model_file": "..\\models\\final_churn_model.joblib",
+    "threshold": 0.35000000000000003,
+    "training_customers": 5634,
+    "test_customers": 1409,
+    "test_accuracy": 0.7281760113555713,
+    "test_precision": 0.49304482225656876,
+    "test_recall": 0.8529411764705882,
+    "test_specificity": 0.6830917874396135,
+    "test_f1": 0.6248775710088149,
+    "test_f2": 0.7442837144190387,
+    "test_roc_auc": 0.8566173241365057,
+    "test_pr_auc": 0.6720154872775411
+}

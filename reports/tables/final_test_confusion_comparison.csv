@@ -1,0 +1,5 @@
+result,threshold_0.50,threshold_0.35
+True Negative,806,707
+False Positive,229,328
+False Negative,94,55
+True Positive,280,319
