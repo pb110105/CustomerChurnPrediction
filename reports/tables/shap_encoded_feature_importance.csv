@@ -1,0 +1,47 @@
+encoded_feature,mean_absolute_shap,mean_signed_shap,original_feature
+categorical__contract_Month-to-month,0.6821335,-0.10244491,contract
+numeric__tenure_months,0.52576023,-0.14876162,tenure_months
+categorical__dependents_No,0.52068716,-0.20539273,dependents
+numeric__monthly_charges,0.24381651,-0.053094514,monthly_charges
+categorical__online_security_No,0.21378098,-0.027567925,online_security
+categorical__internet_service_Fiber optic,0.18375729,-0.03832567,internet_service
+categorical__payment_method_Electronic check,0.17403619,-0.024456484,payment_method
+categorical__tech_support_No,0.1638901,-0.035722304,tech_support
+categorical__contract_Two year,0.12495746,-0.04778238,contract
+numeric__total_charges,0.1237653,-0.03790402,total_charges
+categorical__paperless_billing_No,0.11207101,-0.017673245,paperless_billing
+categorical__multiple_lines_No,0.10557894,-0.006878418,multiple_lines
+categorical__partner_No,0.08938863,0.012501918,partner
+categorical__online_backup_No,0.061519086,-0.0047128424,online_backup
+categorical__streaming_movies_Yes,0.05387584,-0.0039499304,streaming_movies
+categorical__streaming_tv_Yes,0.050542537,-0.0042787157,streaming_tv
+categorical__contract_One year,0.043687545,-0.01546658,contract
+categorical__gender_Female,0.019972855,0.00035048169,gender
+categorical__phone_service_No,0.013648886,-0.0022237438,phone_service
+categorical__internet_service_No,0.013015422,-0.0027073575,internet_service
+categorical__tech_support_Yes,0.009463482,-0.0017814536,tech_support
+categorical__senior_citizen_No,0.008600916,0.00066872634,senior_citizen
+categorical__streaming_tv_No,0.007327393,0.00012551958,streaming_tv
+categorical__payment_method_Bank transfer (automatic),0.006230643,-0.00036803234,payment_method
+categorical__device_protection_No,0.006167946,-0.0017337814,device_protection
+categorical__payment_method_Mailed check,0.0058259047,-0.0026971258,payment_method
+categorical__internet_service_DSL,0.0054658405,-0.00052794506,internet_service
+categorical__online_security_Yes,0.0045509674,0.00032370377,online_security
+categorical__device_protection_Yes,0.0034743256,0.00080906664,device_protection
+categorical__payment_method_Credit card (automatic),0.0024964965,-0.0011139177,payment_method
+categorical__online_backup_Yes,0.0024788685,-0.00024377844,online_backup
+categorical__streaming_movies_No,0.0015441008,-0.00044024512,streaming_movies
+categorical__multiple_lines_Yes,0.0011351036,7.8310026e-05,multiple_lines
+categorical__phone_service_Yes,0.0,0.0,phone_service
+categorical__gender_Male,0.0,0.0,gender
+categorical__dependents_Yes,0.0,0.0,dependents
+categorical__senior_citizen_Yes,0.0,0.0,senior_citizen
+categorical__partner_Yes,0.0,0.0,partner
+categorical__tech_support_No internet service,0.0,0.0,tech_support
+categorical__device_protection_No internet service,0.0,0.0,device_protection
+categorical__online_backup_No internet service,0.0,0.0,online_backup
+categorical__online_security_No internet service,0.0,0.0,online_security
+categorical__multiple_lines_No phone service,0.0,0.0,multiple_lines
+categorical__streaming_tv_No internet service,0.0,0.0,streaming_tv
+categorical__streaming_movies_No internet service,0.0,0.0,streaming_movies
+categorical__paperless_billing_Yes,0.0,0.0,paperless_billing

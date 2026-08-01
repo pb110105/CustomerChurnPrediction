@@ -1,0 +1,5 @@
+retention_priority,customer_count,average_churn_probability,average_cltv,actual_churn_rate
+Priority 1 - High risk and high value,262,0.6358046,5304.706106870229,0.48091603053435117
+Priority 2 - High risk,385,0.66874105,3284.4857142857145,0.5012987012987012
+"Priority 3 - High value, lower risk",441,0.10208393,5414.72335600907,0.06802721088435375
+Priority 4 - Standard monitoring,321,0.11650992,3539.9595015576324,0.0778816199376947
