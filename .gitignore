@@ -29,3 +29,5 @@ models/*.joblib
 
 # Raw dataset
 data/raw/*.csv
+# Keep only the final production model
+!models/final_churn_model.joblib
